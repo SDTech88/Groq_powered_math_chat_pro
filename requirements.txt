@@ -7,3 +7,4 @@ langserve
 python-dotenv
 langchain-core
 streamlit
+wikipedia
